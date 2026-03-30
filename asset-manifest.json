@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/roomieguard/static/css/main.9996ff3f.css",
-    "main.js": "/roomieguard/static/js/main.68258902.js",
-    "index.html": "/roomieguard/index.html",
-    "main.9996ff3f.css.map": "/roomieguard/static/css/main.9996ff3f.css.map",
-    "main.68258902.js.map": "/roomieguard/static/js/main.68258902.js.map"
+    "main.css": "/ROOMIEGUARD-DIGITAL-RENTAL-AGREEMENT-TRUST-SCORE-SYSTEM/static/css/main.9996ff3f.css",
+    "main.js": "/ROOMIEGUARD-DIGITAL-RENTAL-AGREEMENT-TRUST-SCORE-SYSTEM/static/js/main.a3260a26.js",
+    "index.html": "/ROOMIEGUARD-DIGITAL-RENTAL-AGREEMENT-TRUST-SCORE-SYSTEM/index.html",
+    "main.9996ff3f.css.map": "/ROOMIEGUARD-DIGITAL-RENTAL-AGREEMENT-TRUST-SCORE-SYSTEM/static/css/main.9996ff3f.css.map",
+    "main.a3260a26.js.map": "/ROOMIEGUARD-DIGITAL-RENTAL-AGREEMENT-TRUST-SCORE-SYSTEM/static/js/main.a3260a26.js.map"
   },
   "entrypoints": [
     "static/css/main.9996ff3f.css",
-    "static/js/main.68258902.js"
+    "static/js/main.a3260a26.js"
   ]
 }
