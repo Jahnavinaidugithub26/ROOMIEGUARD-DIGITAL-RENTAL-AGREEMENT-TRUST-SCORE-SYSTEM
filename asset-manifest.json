@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/roomieguard/static/css/main.9996ff3f.css",
+    "main.js": "/roomieguard/static/js/main.68258902.js",
+    "index.html": "/roomieguard/index.html",
+    "main.9996ff3f.css.map": "/roomieguard/static/css/main.9996ff3f.css.map",
+    "main.68258902.js.map": "/roomieguard/static/js/main.68258902.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9996ff3f.css",
+    "static/js/main.68258902.js"
+  ]
+}
